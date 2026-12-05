@@ -1,0 +1,6 @@
+{
+  "name": "lab-verifier",
+  "displayName": "Lab Verifier",
+  "version": "1.0.0",
+  "description": "Subagent di verifica per il lab rolling_max (sola lettura file e esecuzione check)."
+}
